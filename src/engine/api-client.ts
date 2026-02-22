@@ -2,7 +2,8 @@ import Constants from 'expo-constants';
 import { BirthData, Chart } from './types';
 
 function getBaseUrl() {
-    return 'http://localhost:3000';
+    // Determine context dynamically later if needed. For now point straight to render.
+    return 'https://drishti-ndfe.onrender.com';
 }
 
 export async function fetchChart(data: BirthData): Promise<Chart> {
