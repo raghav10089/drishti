@@ -1,0 +1,243 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.11.1
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/raghavpandey/Downloads/vedic astrology/drishti/.npmrc
+5 silly config load:file:/Users/raghavpandey/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm exec expo start --web --clear --port 8081
+8 verbose argv "exec" "--yes" "--" "expo" "start" "--web" "--clear" "--port" "8081"
+9 verbose logfile logs-max:10 dir:/Users/raghavpandey/Downloads/vedic astrology/drishti/.npm-cache/_logs/2026-02-21T19_00_20_593Z-
+10 verbose logfile /Users/raghavpandey/Downloads/vedic astrology/drishti/.npm-cache/_logs/2026-02-21T19_00_20_593Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose shrinkwrap failed to load /Users/raghavpandey/Downloads/vedic astrology/drishti EPERM: operation not permitted, open '/Users/raghavpandey/Downloads/vedic astrology/drishti/node_modules/.package-lock.json'
+14 http fetch GET 200 https://registry.npmjs.org/expo 157ms (cache revalidated)
+15 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+16 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+17 silly idealTree buildDeps
+18 silly fetch manifest expo@54.0.33
+19 silly packumentCache full:https://registry.npmjs.org/expo cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/expo 47ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/expo set size:3524677 disposed:false
+22 silly fetch manifest @expo/dom-webview@*
+23 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@expo%2fdom-webview 379ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview set size:316016 disposed:false
+26 silly fetch manifest react@*
+27 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/react 55ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmjs.org/react set size:6508025 disposed:false
+30 silly fetch manifest react-native@*
+31 silly packumentCache full:https://registry.npmjs.org/react-native cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/react-native 64ms (cache revalidated)
+33 silly packumentCache full:https://registry.npmjs.org/react-native set size:14842054 disposed:false
+34 silly fetch manifest @types/react@^19.1.1
+35 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@types%2freact 63ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2588986 disposed:false
+38 silly fetch manifest @expo/metro-runtime@*
+39 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/@expo%2fmetro-runtime 375ms (cache revalidated)
+41 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime set size:579489 disposed:false
+42 silly fetch manifest react-dom@*
+43 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/react-dom 54ms (cache revalidated)
+45 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8624335 disposed:false
+46 silly fetch manifest react-native-webview@*
+47 silly packumentCache full:https://registry.npmjs.org/react-native-webview cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/react-native-webview 54ms (cache revalidated)
+49 silly packumentCache full:https://registry.npmjs.org/react-native-webview set size:1350913 disposed:false
+50 silly placeDep ROOT expo@54.0.33 OK for:  want: 54.0.33
+51 silly placeDep ROOT react@19.2.4 OK for: expo@54.0.33 want: *
+52 silly placeDep ROOT react-native@0.84.0 OK for: expo@54.0.33 want: *
+53 silly fetch manifest @expo/cli@54.0.23
+54 silly packumentCache full:https://registry.npmjs.org/@expo%2fcli cache-miss
+55 silly fetch manifest expo-font@~14.0.11
+56 silly packumentCache full:https://registry.npmjs.org/expo-font cache-miss
+57 silly fetch manifest expo-asset@~12.0.12
+58 silly packumentCache full:https://registry.npmjs.org/expo-asset cache-miss
+59 silly fetch manifest @expo/metro@~54.2.0
+60 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro cache-miss
+61 silly fetch manifest @expo/config@~12.0.13
+62 silly packumentCache full:https://registry.npmjs.org/@expo%2fconfig cache-miss
+63 silly fetch manifest pretty-format@^29.7.0
+64 silly packumentCache full:https://registry.npmjs.org/pretty-format cache-miss
+65 silly fetch manifest react-refresh@^0.14.2
+66 silly packumentCache full:https://registry.npmjs.org/react-refresh cache-miss
+67 http fetch GET 200 https://registry.npmjs.org/expo-font 46ms (cache revalidated)
+68 silly packumentCache full:https://registry.npmjs.org/expo-font set size:797304 disposed:false
+69 silly fetch manifest @babel/runtime@^7.20.0
+70 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/pretty-format 115ms (cache revalidated)
+72 silly packumentCache full:https://registry.npmjs.org/pretty-format set size:591748 disposed:false
+73 silly fetch manifest @expo/devtools@0.1.8
+74 silly packumentCache full:https://registry.npmjs.org/@expo%2fdevtools cache-miss
+75 http fetch GET 200 https://registry.npmjs.org/@expo%2fconfig 123ms (cache revalidated)
+76 silly packumentCache full:https://registry.npmjs.org/@expo%2fconfig set size:1329510 disposed:false
+77 silly fetch manifest expo-constants@~18.0.13
+78 silly packumentCache full:https://registry.npmjs.org/expo-constants cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/react-refresh 136ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmjs.org/react-refresh set size:6208620 disposed:false
+81 silly fetch manifest expo-keep-awake@~15.0.8
+82 silly packumentCache full:https://registry.npmjs.org/expo-keep-awake cache-miss
+83 http fetch GET 200 https://registry.npmjs.org/expo-asset 157ms (cache revalidated)
+84 silly packumentCache full:https://registry.npmjs.org/expo-asset set size:874212 disposed:false
+85 silly fetch manifest expo-file-system@~19.0.21
+86 silly packumentCache full:https://registry.npmjs.org/expo-file-system cache-miss
+87 http fetch GET 200 https://registry.npmjs.org/expo-constants 39ms (cache revalidated)
+88 silly packumentCache full:https://registry.npmjs.org/expo-constants set size:904595 disposed:false
+89 silly fetch manifest @expo/fingerprint@0.15.4
+90 silly packumentCache full:https://registry.npmjs.org/@expo%2ffingerprint cache-miss
+91 http fetch GET 200 https://registry.npmjs.org/@expo%2fdevtools 51ms (cache revalidated)
+92 silly packumentCache full:https://registry.npmjs.org/@expo%2fdevtools set size:144834 disposed:false
+93 silly fetch manifest babel-preset-expo@~54.0.10
+94 silly packumentCache full:https://registry.npmjs.org/babel-preset-expo cache-miss
+95 http fetch GET 200 https://registry.npmjs.org/expo-file-system 48ms (cache revalidated)
+96 silly packumentCache full:https://registry.npmjs.org/expo-file-system set size:929141 disposed:false
+97 silly fetch manifest expo-modules-core@3.0.29
+98 silly packumentCache full:https://registry.npmjs.org/expo-modules-core cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/babel-preset-expo 42ms (cache revalidated)
+100 silly packumentCache full:https://registry.npmjs.org/babel-preset-expo set size:989362 disposed:false
+101 silly fetch manifest @expo/metro-config@54.0.14
+102 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-config cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/@expo%2fcli 485ms (cache revalidated)
+104 silly packumentCache full:https://registry.npmjs.org/@expo%2fcli set size:2314478 disposed:false
+105 silly fetch manifest @expo/vector-icons@^15.0.3
+106 silly packumentCache full:https://registry.npmjs.org/@expo%2fvector-icons cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/@expo%2fvector-icons 48ms (cache revalidated)
+108 silly packumentCache full:https://registry.npmjs.org/@expo%2fvector-icons set size:219001 disposed:false
+109 silly fetch manifest @expo/config-plugins@~54.0.4
+110 silly packumentCache full:https://registry.npmjs.org/@expo%2fconfig-plugins cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/@expo%2fconfig-plugins 48ms (cache revalidated)
+112 silly packumentCache full:https://registry.npmjs.org/@expo%2fconfig-plugins set size:1096339 disposed:false
+113 silly fetch manifest @ungap/structured-clone@^1.3.0
+114 silly packumentCache full:https://registry.npmjs.org/@ungap%2fstructured-clone cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/expo-modules-core 391ms (cache revalidated)
+116 silly packumentCache full:https://registry.npmjs.org/expo-modules-core set size:1127943 disposed:false
+117 silly fetch manifest expo-modules-autolinking@3.0.24
+118 silly packumentCache full:https://registry.npmjs.org/expo-modules-autolinking cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/@ungap%2fstructured-clone 47ms (cache revalidated)
+120 silly packumentCache full:https://registry.npmjs.org/@ungap%2fstructured-clone set size:55958 disposed:false
+121 silly fetch manifest whatwg-url-without-unicode@8.0.0-3
+122 silly packumentCache full:https://registry.npmjs.org/whatwg-url-without-unicode cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/expo-modules-autolinking 44ms (cache revalidated)
+124 silly packumentCache full:https://registry.npmjs.org/expo-modules-autolinking set size:800066 disposed:false
+125 silly fetch manifest ws@^7.5.10
+126 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+127 http fetch GET 200 https://registry.npmjs.org/ws 42ms (cache revalidated)
+128 silly packumentCache full:https://registry.npmjs.org/ws set size:413307 disposed:false
+129 silly fetch manifest anser@^1.4.9
+130 silly packumentCache full:https://registry.npmjs.org/anser cache-miss
+131 http fetch GET 200 https://registry.npmjs.org/anser 48ms (cache revalidated)
+132 silly packumentCache full:https://registry.npmjs.org/anser set size:109321 disposed:false
+133 silly fetch manifest yargs@^17.6.2
+134 silly packumentCache full:https://registry.npmjs.org/yargs cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/yargs 47ms (cache revalidated)
+136 silly packumentCache full:https://registry.npmjs.org/yargs set size:743056 disposed:false
+137 silly fetch manifest semver@^7.1.3
+138 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+139 http fetch GET 200 https://registry.npmjs.org/semver 52ms (cache revalidated)
+140 silly packumentCache full:https://registry.npmjs.org/semver set size:229678 disposed:false
+141 silly fetch manifest promise@^8.3.0
+142 silly packumentCache full:https://registry.npmjs.org/promise cache-miss
+143 http fetch GET 200 https://registry.npmjs.org/promise 42ms (cache revalidated)
+144 silly packumentCache full:https://registry.npmjs.org/promise set size:112704 disposed:false
+145 silly fetch manifest base64-js@^1.5.1
+146 silly packumentCache full:https://registry.npmjs.org/base64-js cache-miss
+147 http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 850ms (cache revalidated)
+148 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3322062 disposed:false
+149 silly fetch manifest commander@^12.0.0
+150 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+151 http fetch GET 200 https://registry.npmjs.org/expo-keep-awake 755ms (cache revalidated)
+152 silly packumentCache full:https://registry.npmjs.org/expo-keep-awake set size:636207 disposed:false
+153 silly fetch manifest invariant@^2.2.4
+154 silly packumentCache full:https://registry.npmjs.org/invariant cache-miss
+155 http fetch GET 200 https://registry.npmjs.org/base64-js 46ms (cache revalidated)
+156 silly packumentCache full:https://registry.npmjs.org/base64-js set size:41270 disposed:false
+157 silly fetch manifest scheduler@0.27.0
+158 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+159 http fetch GET 200 https://registry.npmjs.org/commander 42ms (cache revalidated)
+160 silly packumentCache full:https://registry.npmjs.org/commander set size:306325 disposed:false
+161 silly fetch manifest ansi-regex@^5.0.0
+162 silly packumentCache full:https://registry.npmjs.org/ansi-regex cache-miss
+163 http fetch GET 200 https://registry.npmjs.org/invariant 43ms (cache revalidated)
+164 silly packumentCache full:https://registry.npmjs.org/invariant set size:22008 disposed:false
+165 silly fetch manifest babel-jest@^29.7.0
+166 silly packumentCache full:https://registry.npmjs.org/babel-jest cache-miss
+167 http fetch GET 200 https://registry.npmjs.org/scheduler 48ms (cache revalidated)
+168 silly packumentCache full:https://registry.npmjs.org/scheduler set size:5403080 disposed:false
+169 silly fetch manifest nullthrows@^1.1.1
+170 silly packumentCache full:https://registry.npmjs.org/nullthrows cache-miss
+171 http fetch GET 200 https://registry.npmjs.org/ansi-regex 54ms (cache revalidated)
+172 silly packumentCache full:https://registry.npmjs.org/ansi-regex set size:43572 disposed:false
+173 silly fetch manifest tinyglobby@^0.2.15
+174 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+175 http fetch GET 200 https://registry.npmjs.org/babel-jest 53ms (cache revalidated)
+176 silly packumentCache full:https://registry.npmjs.org/babel-jest set size:684348 disposed:false
+177 silly fetch manifest memoize-one@^5.0.0
+178 silly packumentCache full:https://registry.npmjs.org/memoize-one cache-miss
+179 http fetch GET 200 https://registry.npmjs.org/whatwg-url-without-unicode 398ms (cache revalidated)
+180 silly packumentCache full:https://registry.npmjs.org/whatwg-url-without-unicode set size:35141 disposed:false
+181 silly fetch manifest whatwg-fetch@^3.0.0
+182 silly packumentCache full:https://registry.npmjs.org/whatwg-fetch cache-miss
+183 http fetch GET 200 https://registry.npmjs.org/memoize-one 45ms (cache revalidated)
+184 silly packumentCache full:https://registry.npmjs.org/memoize-one set size:217155 disposed:false
+185 silly fetch manifest metro-runtime@^0.83.3
+186 silly packumentCache full:https://registry.npmjs.org/metro-runtime cache-miss
+187 http fetch GET 200 https://registry.npmjs.org/tinyglobby 50ms (cache revalidated)
+188 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:49812 disposed:false
+189 silly fetch manifest react-refresh@^0.14.0
+190 silly packumentCache full:https://registry.npmjs.org/react-refresh cache-miss
+191 http cache https://registry.npmjs.org/react-refresh 6ms (cache hit)
+192 silly packumentCache full:https://registry.npmjs.org/react-refresh set size:6208620 disposed:false
+193 silly fetch manifest hermes-compiler@250829098.0.7
+194 silly packumentCache full:https://registry.npmjs.org/hermes-compiler cache-miss
+195 http fetch GET 200 https://registry.npmjs.org/whatwg-fetch 42ms (cache revalidated)
+196 silly packumentCache full:https://registry.npmjs.org/whatwg-fetch set size:120970 disposed:false
+197 silly fetch manifest abort-controller@^3.0.0
+198 silly packumentCache full:https://registry.npmjs.org/abort-controller cache-miss
+199 http fetch GET 200 https://registry.npmjs.org/metro-runtime 41ms (cache revalidated)
+200 silly packumentCache full:https://registry.npmjs.org/metro-runtime set size:199995 disposed:false
+201 silly fetch manifest metro-source-map@^0.83.3
+202 silly packumentCache full:https://registry.npmjs.org/metro-source-map cache-miss
+203 http fetch GET 200 https://registry.npmjs.org/hermes-compiler 44ms (cache miss)
+204 silly packumentCache full:https://registry.npmjs.org/hermes-compiler set size:undefined disposed:false
+205 silly fetch manifest stacktrace-parser@^0.1.10
+206 silly packumentCache full:https://registry.npmjs.org/stacktrace-parser cache-miss
+207 http fetch GET 200 https://registry.npmjs.org/abort-controller 41ms (cache revalidated)
+208 silly packumentCache full:https://registry.npmjs.org/abort-controller set size:47272 disposed:false
+209 silly fetch manifest flow-enums-runtime@^0.0.6
+210 silly packumentCache full:https://registry.npmjs.org/flow-enums-runtime cache-miss
+211 http fetch GET 200 https://registry.npmjs.org/metro-source-map 39ms (cache revalidated)
+212 silly packumentCache full:https://registry.npmjs.org/metro-source-map set size:408364 disposed:false
+213 silly fetch manifest react-devtools-core@^6.1.5
+214 silly packumentCache full:https://registry.npmjs.org/react-devtools-core cache-miss
+215 http fetch GET 200 https://registry.npmjs.org/flow-enums-runtime 39ms (cache revalidated)
+216 silly packumentCache full:https://registry.npmjs.org/flow-enums-runtime set size:20749 disposed:false
+217 silly fetch manifest regenerator-runtime@^0.13.2
+218 silly packumentCache full:https://registry.npmjs.org/regenerator-runtime cache-miss
+219 http fetch GET 200 https://registry.npmjs.org/stacktrace-parser 46ms (cache revalidated)
+220 silly packumentCache full:https://registry.npmjs.org/stacktrace-parser set size:31168 disposed:false
+221 silly fetch manifest @react-native/codegen@0.84.0
+222 silly packumentCache full:https://registry.npmjs.org/@react-native%2fcodegen cache-miss
+223 http fetch GET 200 https://registry.npmjs.org/react-devtools-core 44ms (cache revalidated)
+224 silly packumentCache full:https://registry.npmjs.org/react-devtools-core set size:459848 disposed:false
+225 silly fetch manifest jest-environment-node@^29.7.0
+226 silly packumentCache full:https://registry.npmjs.org/jest-environment-node cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/regenerator-runtime 43ms (cache revalidated)
+228 silly packumentCache full:https://registry.npmjs.org/regenerator-runtime set size:59671 disposed:false
+229 silly fetch manifest @react-native/js-polyfills@0.84.0
+230 silly packumentCache full:https://registry.npmjs.org/@react-native%2fjs-polyfills cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/jest-environment-node 39ms (cache revalidated)
+232 silly packumentCache full:https://registry.npmjs.org/jest-environment-node set size:641406 disposed:false
+233 silly fetch manifest @react-native/gradle-plugin@0.84.0
+234 silly packumentCache full:https://registry.npmjs.org/@react-native%2fgradle-plugin cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/nullthrows 394ms (cache revalidated)
+236 silly packumentCache full:https://registry.npmjs.org/nullthrows set size:14885 disposed:false
+237 silly fetch manifest @react-native/assets-registry@0.84.0
+238 silly packumentCache full:https://registry.npmjs.org/@react-native%2fassets-registry cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/@expo%2fmetro-config 1222ms (cache revalidated)
+240 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-config set size:1343520 disposed:false
+241 silly fetch manifest @react-native/normalize-colors@0.84.0
+242 silly packumentCache full:https://registry.npmjs.org/@react-native%2fnormalize-colors cache-miss

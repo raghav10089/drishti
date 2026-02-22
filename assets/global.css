@@ -1,0 +1,435 @@
+/* ============================================================
+   DRISHTI — Premium Vedic Astrology Design System
+   Google × Apple Fusion · Native Web · Vibrancy · Depth
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* ---------- Root Tokens ---------- */
+:root {
+  --bg: #F0F2F5;
+  --bg-warm: #FEFBF6;
+  --surface: #FFFFFF;
+  --surface-raised: rgba(255, 255, 255, 0.88);
+  --surface-overlay: rgba(255, 255, 255, 0.72);
+  --text: #1D1D1F;
+  --text-2: #6E6E73;
+  --text-3: #AEAEB2;
+  --accent: #1A73E8;
+  --accent-dark: #1558D6;
+  --accent-light: rgba(26, 115, 232, 0.10);
+  --accent-tint: rgba(26, 115, 232, 0.04);
+  --warm: #FF6B35;
+  --purple: #AF52DE;
+  --green: #34C759;
+  --gold: #FFB340;
+  --teal: #5AC8FA;
+  --border: #D2D2D7;
+  --border-light: rgba(0, 0, 0, 0.06);
+  --shadow: 0, 0, 0;
+  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-google: cubic-bezier(0.2, 0, 0, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0, 1);
+  --duration-fast: 180ms;
+  --duration-medium: 300ms;
+  --duration-slow: 500ms;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+}
+
+/* ---------- Global resets ---------- */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif !important;
+  color: var(--text);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Rich Gradient Mesh Background ---------- */
+body {
+  background: var(--bg) !important;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% 10%, rgba(26, 115, 232, 0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 85%, rgba(175, 82, 222, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255, 179, 64, 0.03) 0%, transparent 60%),
+    linear-gradient(180deg, #F5F3EE 0%, #F0F2F5 40%, #EBEDF2 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* ---------- Selection ---------- */
+::selection {
+  background: rgba(26, 115, 232, 0.20);
+  color: var(--text);
+}
+
+/* ---------- Elegant Scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 3px;
+  transition: background var(--duration-fast) ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.22);
+}
+
+/* ============================================================
+   DESKTOP SIDEBAR — Premium Native Web Navigation
+   Uses tabBarPosition: 'left' API for layout; CSS polishes visuals
+   ============================================================ */
+
+@media (min-width: 860px) {
+
+  /* ─── Sidebar branding ─── */
+  div[role="tablist"]::before {
+    content: '✧  Drishti';
+    display: flex;
+    align-items: center;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #1D1D1F;
+    padding: 28px 22px 24px 22px;
+    letter-spacing: -0.3px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    margin-bottom: 12px;
+    flex-shrink: 0;
+  }
+
+  /* ─── Sidebar tab items ─── */
+  div[role="tab"] {
+    cursor: pointer !important;
+    transition: background-color 150ms ease !important;
+  }
+
+  /* Hover: subtle lift */
+  div[role="tab"]:hover {
+    background-color: rgba(0, 0, 0, 0.03) !important;
+  }
+
+  /* Active: don't fight with tabBarActiveBackgroundColor, just add hover distinction */
+  div[role="tab"][aria-selected="true"]:hover {
+    background-color: rgba(26, 115, 232, 0.12) !important;
+  }
+
+  /* Make ALL text in sidebar darker for readability */
+  div[role="tablist"] span {
+    font-weight: 500 !important;
+  }
+
+  /* ─── Version footer ─── */
+  div[role="tablist"]::after {
+    content: 'Vedic Engine v1.0';
+    display: block;
+    margin-top: auto;
+    padding: 16px 22px;
+    font-size: 10px;
+    color: #AEAEB2;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    flex-shrink: 0;
+  }
+}
+
+/* ============================================================
+   NATIVE WEB INTERACTIONS
+   ============================================================ */
+
+@media (hover: hover) {
+  div[style*="border-radius"]:not([role="tab"]):not([role="tablist"]) {
+    transition: box-shadow var(--duration-medium) var(--ease-apple),
+      transform var(--duration-medium) var(--ease-apple) !important;
+  }
+}
+
+/* ---------- Luxurious Inputs ---------- */
+input,
+textarea {
+  font-family: 'Outfit', 'Inter', sans-serif !important;
+  transition: border-color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease !important;
+  caret-color: var(--accent) !important;
+}
+
+input:focus,
+textarea:focus {
+  outline: none !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 4px var(--accent-light),
+    0 2px 8px rgba(var(--shadow), 0.06) !important;
+}
+
+input::placeholder {
+  font-style: normal;
+  color: var(--text-3);
+  font-weight: 300;
+}
+
+/* ---------- Page Entry Animation ---------- */
+#root>div>div {
+  animation: pageIn 0.5s var(--ease-decelerate);
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Staggered Fade-in ---------- */
+@keyframes staggerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stagger-item {
+  animation: staggerFadeIn 0.4s var(--ease-decelerate) both;
+}
+
+.stagger-item:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.stagger-item:nth-child(2) {
+  animation-delay: 50ms;
+}
+
+.stagger-item:nth-child(3) {
+  animation-delay: 100ms;
+}
+
+.stagger-item:nth-child(4) {
+  animation-delay: 150ms;
+}
+
+.stagger-item:nth-child(5) {
+  animation-delay: 200ms;
+}
+
+.stagger-item:nth-child(6) {
+  animation-delay: 250ms;
+}
+
+.stagger-item:nth-child(7) {
+  animation-delay: 300ms;
+}
+
+.stagger-item:nth-child(8) {
+  animation-delay: 350ms;
+}
+
+.stagger-item:nth-child(9) {
+  animation-delay: 400ms;
+}
+
+/* ---------- Planet Pulse Glow ---------- */
+@keyframes planetPulse {
+
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0px rgba(26, 115, 232, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 10px rgba(26, 115, 232, 0.35));
+  }
+}
+
+.planet-selected {
+  animation: planetPulse 2.5s ease-in-out infinite;
+}
+
+/* ---------- Subtle Noise Texture ---------- */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.018;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+}
+
+/* ---------- Interactive Cards ---------- */
+.interactive-card {
+  transition: transform var(--duration-medium) var(--ease-spring),
+    box-shadow var(--duration-medium) var(--ease-apple) !important;
+}
+
+@media (hover: hover) {
+  .interactive-card:hover {
+    transform: translateY(-3px) scale(1.005) !important;
+    box-shadow: 0 12px 40px rgba(var(--shadow), 0.10),
+      0 4px 12px rgba(var(--shadow), 0.05) !important;
+  }
+}
+
+.interactive-card:active {
+  transform: scale(0.97) !important;
+  box-shadow: 0 2px 8px rgba(var(--shadow), 0.06) !important;
+}
+
+/* ---------- Hover Lift ---------- */
+.hover-lift {
+  transition: transform var(--duration-fast) var(--ease-apple),
+    box-shadow var(--duration-medium) var(--ease-apple) !important;
+}
+
+@media (hover: hover) {
+  .hover-lift:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 16px rgba(var(--shadow), 0.08),
+      0 12px 40px rgba(var(--shadow), 0.05) !important;
+  }
+}
+
+/* ---------- Pressable Spring ---------- */
+.pressable-spring {
+  transition: transform var(--duration-fast) var(--ease-spring) !important;
+}
+
+.pressable-spring:active {
+  transform: scale(0.95) !important;
+}
+
+/* ---------- Shimmer Loading ---------- */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.04) 0%, rgba(255, 255, 255, 0.5) 50%, rgba(0, 0, 0, 0.04) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+/* ---------- Badge Pop ---------- */
+@keyframes badgePop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+
+  60% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.badge-pop {
+  animation: badgePop 0.35s var(--ease-spring) both;
+}
+
+/* ---------- Progress Bar ---------- */
+@keyframes progressGrow {
+  from {
+    width: 0%;
+  }
+}
+
+.progress-animate {
+  animation: progressGrow 1s var(--ease-decelerate) both;
+}
+
+/* ---------- Float-in ---------- */
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.float-in {
+  animation: floatIn 0.6s var(--ease-decelerate) both;
+}
+
+/* ---------- Focus Ring ---------- */
+:focus-visible {
+  outline: 3px solid var(--accent) !important;
+  outline-offset: 2px !important;
+  border-radius: 6px;
+}
+
+/* ---------- Glassmorphism ---------- */
+.glass {
+  background: var(--surface-overlay) !important;
+  backdrop-filter: blur(40px) saturate(200%) !important;
+  -webkit-backdrop-filter: blur(40px) saturate(200%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ---------- Gradient text ---------- */
+.gradient-text {
+  background: linear-gradient(135deg, var(--accent), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ---------- Link styles ---------- */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--duration-fast) ease;
+}
+
+a:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
